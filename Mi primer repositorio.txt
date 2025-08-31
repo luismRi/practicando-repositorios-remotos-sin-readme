@@ -1,0 +1,3 @@
+Mi nombre es: Luis Ricci y estoy usando la interfaz gráfica de Windows.
+
+Ahora desde mi Editor de Códigos saludo diciendo "Hola Mundo"
